@@ -290,7 +290,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
     if (popup) {
         // Show the offer shortly after the website loads.
-        popupTimer = window.setTimeout(openOfferPopup, 200);
+        popupTimer = window.setTimeout(openOfferPopup, 900);
 
         if (closeButton) {
             closeButton.addEventListener("click", closeOfferPopup);
